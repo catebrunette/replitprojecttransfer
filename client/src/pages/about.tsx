@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import headshot from "@assets/IMG_2120_1771879725080.JPG";
 import resumePdf from "@assets/Cate_Brunette_Resume_(3)_1771884421931.pdf";
+import goldFrame from "@assets/601R-AG__74790_1771884712204.jpg";
 
 export default function About() {
   return (
@@ -13,29 +14,23 @@ export default function About() {
           transition={{ duration: 0.8 }}
           className="lg:col-span-4 lg:sticky lg:top-32"
         >
-          <div className="aspect-[4/5] w-full max-w-sm mx-auto relative shadow-[0_30px_60px_rgba(0,0,0,0.7)] p-4 md:p-6 bg-gradient-to-br from-[#8a6d3b] via-[#f9e596] to-[#8a6d3b] rounded-sm">
-            {/* Inner darker carved molding */}
-            <div className="w-full h-full p-3 md:p-4 bg-gradient-to-tr from-[#4a3621] via-[#8a6d3b] to-[#2a1b15] shadow-[inset_0_0_20px_rgba(0,0,0,0.9)] rounded-sm">
-              {/* Gold inner fillet */}
-              <div className="w-full h-full p-2 bg-gradient-to-br from-[#dfb141] via-[#fcf6ba] to-[#dfb141] shadow-[0_0_15px_rgba(0,0,0,0.8)] rounded-sm">
-                {/* Canvas/Matte inner shadow & border */}
-                <div className="w-full h-full overflow-hidden relative border border-[#2a1b15] shadow-[inset_0_10px_30px_rgba(0,0,0,0.8)] bg-[#1a1110]">
-                  <img 
-                    src={headshot} 
-                    alt="Cate Brunette Portrait" 
-                    className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
-                  />
-                  {/* Subtle glass reflection overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
-                </div>
-              </div>
-            </div>
+          <div className="aspect-[4/5] w-full max-w-sm mx-auto relative shadow-[0_30px_60px_rgba(0,0,0,0.7)] p-[12%] rounded-sm overflow-hidden flex items-center justify-center">
+            {/* The actual frame image as a background layer that fills the container */}
+            <div 
+              className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover"
+              style={{ backgroundImage: `url(${goldFrame})` }}
+            ></div>
             
-            {/* Corner ornaments */}
-            <div className="absolute top-0 left-0 w-8 h-8 md:w-10 md:h-10 bg-gradient-to-br from-[#f9e596] to-[#b38728] rounded-br-full shadow-[2px_2px_6px_rgba(0,0,0,0.5)] border-b border-r border-[#8a6d3b]"></div>
-            <div className="absolute top-0 right-0 w-8 h-8 md:w-10 md:h-10 bg-gradient-to-bl from-[#f9e596] to-[#b38728] rounded-bl-full shadow-[-2px_2px_6px_rgba(0,0,0,0.5)] border-b border-l border-[#8a6d3b]"></div>
-            <div className="absolute bottom-0 left-0 w-8 h-8 md:w-10 md:h-10 bg-gradient-to-tr from-[#f9e596] to-[#b38728] rounded-tr-full shadow-[2px_-2px_6px_rgba(0,0,0,0.5)] border-t border-r border-[#8a6d3b]"></div>
-            <div className="absolute bottom-0 right-0 w-8 h-8 md:w-10 md:h-10 bg-gradient-to-tl from-[#f9e596] to-[#b38728] rounded-tl-full shadow-[-2px_-2px_6px_rgba(0,0,0,0.5)] border-t border-l border-[#8a6d3b]"></div>
+            {/* The portrait container that sits "inside" the frame's opening */}
+            <div className="w-[82%] h-[82%] relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] bg-[#1a1110]">
+              <img 
+                src={headshot} 
+                alt="Cate Brunette Portrait" 
+                className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
+              />
+              {/* Subtle glass reflection overlay */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
+            </div>
           </div>
         </motion.div>
 
