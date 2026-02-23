@@ -1,27 +1,30 @@
 import { motion } from "framer-motion";
-import work1 from "@/assets/images/work1.png";
-import work2 from "@/assets/images/work2.png";
+import spotifyCampaign from "@/assets/images/spotify-campaign.png";
+import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
 import work3 from "@/assets/images/work3.png";
 
 const projects = [
   {
     id: 1,
-    title: "Urban Campaign",
-    category: "Advertising",
-    image: work1,
-    year: "2025"
+    title: "Spotify - New Vibe",
+    category: "Billboard Campaign",
+    description: "An interactive QR billboard campaign aimed at Gen Z, allowing people to share and discover new music from strangers on the street. Designed to increase app interaction and Spotify Premium signups.",
+    image: spotifyCampaign,
+    year: "2024"
   },
   {
     id: 2,
-    title: "Aura Identity",
-    category: "Brand Design",
-    image: work2,
+    title: "Muttville Senior Dog Rescue",
+    category: "AR Interactive Campaign",
+    description: "An AR billboard placed in SF's Mission District using sensors to allow passersby to 'interact' with virtual senior dogs. The campaign aims to break age bias and drive adoption traffic.",
+    image: muttvilleCampaign,
     year: "2024"
   },
   {
     id: 3,
     title: "Flow App",
     category: "UI/UX Design",
+    description: "A conceptual mobile application focused on seamless user experience and modern interface design patterns.",
     image: work3,
     year: "2024"
   }
@@ -38,7 +41,7 @@ export default function Work() {
       >
         <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter">SELECTED WORKS</h1>
         <p className="font-sans text-secondary mt-6 max-w-xl text-lg font-light">
-          A curated collection of my recent projects exploring the intersection of advertising strategy and visual design.
+          A curated collection of my recent projects exploring the intersection of advertising strategy, visual design, and interactive experiences.
         </p>
       </motion.div>
 
@@ -60,12 +63,17 @@ export default function Work() {
               <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/10 transition-colors duration-500" />
             </div>
             
-            <div className="flex justify-between items-start">
-              <div>
-                <h3 className="font-serif text-2xl font-bold group-hover:text-primary transition-colors">{project.title}</h3>
-                <p className="font-sans text-xs text-secondary tracking-[0.2em] uppercase mt-2">{project.category}</p>
+            <div className="flex flex-col items-start">
+              <div className="flex justify-between items-start w-full">
+                <div>
+                  <h3 className="font-serif text-2xl font-bold group-hover:text-primary transition-colors">{project.title}</h3>
+                  <p className="font-sans text-xs text-secondary tracking-[0.2em] uppercase mt-2">{project.category}</p>
+                </div>
+                <span className="font-sans text-sm font-light text-muted-foreground">{project.year}</span>
               </div>
-              <span className="font-sans text-sm font-light text-muted-foreground">{project.year}</span>
+              <p className="font-sans text-sm text-secondary font-light mt-4 leading-relaxed">
+                {project.description}
+              </p>
             </div>
           </motion.div>
         ))}
