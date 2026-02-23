@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import headshot from "@/assets/images/headshot.png";
+import headshot from "@assets/IMG_2120_1771879725080.JPG";
 
 export default function About() {
   return (
