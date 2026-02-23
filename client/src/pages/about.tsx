@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import headshot from "@assets/IMG_2120_1771879725080.JPG";
 import resumePdf from "@assets/Cate_Brunette_Resume_(3)_1771884421931.pdf";
-import goldFrame from "@assets/601R-AG__74790_1771884712204.jpg";
 
 export default function About() {
   return (
@@ -14,23 +13,12 @@ export default function About() {
           transition={{ duration: 0.8 }}
           className="lg:col-span-4 lg:sticky lg:top-32"
         >
-          <div className="aspect-[4/5] w-full max-w-sm mx-auto relative shadow-[0_30px_60px_rgba(0,0,0,0.7)] p-[12%] rounded-sm overflow-hidden flex items-center justify-center">
-            {/* The actual frame image as a background layer that fills the container */}
-            <div 
-              className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover"
-              style={{ backgroundImage: `url(${goldFrame})` }}
-            ></div>
-            
-            {/* The portrait container that sits "inside" the frame's opening */}
-            <div className="w-[82%] h-[82%] relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] bg-[#1a1110]">
-              <img 
-                src={headshot} 
-                alt="Cate Brunette Portrait" 
-                className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
-              />
-              {/* Subtle glass reflection overlay */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
-            </div>
+          <div className="aspect-[4/5] w-full max-w-sm mx-auto relative shadow-[0_20px_40px_rgba(0,0,0,0.4)] rounded-sm overflow-hidden bg-muted">
+            <img 
+              src={headshot} 
+              alt="Cate Brunette Portrait" 
+              className="w-full h-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-700"
+            />
           </div>
         </motion.div>
 
