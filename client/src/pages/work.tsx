@@ -56,26 +56,15 @@ export default function Work() {
             transition={{ duration: 0.8, delay: index * 0.2 }}
             className="group flex flex-col"
           >
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 mb-12">
-              <div className="lg:col-span-7 relative aspect-[4/3] overflow-hidden bg-muted">
-                <img 
-                  src={project.image} 
-                  alt={project.title} 
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/10 transition-colors duration-500" />
+            <div className="flex flex-col items-start w-full justify-center mb-12">
+              <div className="flex flex-col items-start w-full">
+                <span className="font-sans text-sm font-light text-muted-foreground mb-4">{project.year}</span>
+                <h3 className="font-serif text-4xl lg:text-5xl font-bold group-hover:text-primary transition-colors tracking-tight leading-none">{project.title}</h3>
+                <p className="font-sans text-sm text-secondary tracking-[0.2em] uppercase mt-6 border-b border-border pb-4 w-full">{project.category}</p>
               </div>
-              
-              <div className="lg:col-span-5 flex flex-col items-start w-full justify-center">
-                <div className="flex flex-col items-start w-full">
-                  <span className="font-sans text-sm font-light text-muted-foreground mb-4">{project.year}</span>
-                  <h3 className="font-serif text-4xl lg:text-5xl font-bold group-hover:text-primary transition-colors tracking-tight leading-none">{project.title}</h3>
-                  <p className="font-sans text-sm text-secondary tracking-[0.2em] uppercase mt-6 border-b border-border pb-4 w-full">{project.category}</p>
-                </div>
-                <p className="font-sans text-lg text-secondary font-light mt-8 leading-relaxed">
-                  {project.description}
-                </p>
-              </div>
+              <p className="font-sans text-lg text-secondary font-light mt-8 leading-relaxed">
+                {project.description}
+              </p>
             </div>
             
             {project.slides && project.slides.length > 0 && (
