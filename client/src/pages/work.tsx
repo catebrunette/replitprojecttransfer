@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import spotifyCampaign from "@/assets/images/spotify-campaign.png";
 import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
-import work3 from "@/assets/images/work3.png";
 
 const projects = [
   {
@@ -21,14 +20,6 @@ const projects = [
     image: muttvilleCampaign,
     year: "2024",
     slides: Array.from({ length: 13 }, (_, i) => `/decks/muttville/slide-${String(i + 1).padStart(2, '0')}.png`)
-  },
-  {
-    id: 3,
-    title: "Flow App",
-    category: "UI/UX Design",
-    description: "A conceptual mobile application focused on seamless user experience and modern interface design patterns.",
-    image: work3,
-    year: "2024"
   }
 ];
 
