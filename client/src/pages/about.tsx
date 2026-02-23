@@ -13,12 +13,14 @@ export default function About() {
           transition={{ duration: 0.8 }}
           className="lg:col-span-4 lg:sticky lg:top-32"
         >
-          <div className="aspect-[4/5] w-full max-w-sm mx-auto overflow-hidden relative shadow-xl rounded-2xl">
-            <img 
-              src={headshot} 
-              alt="Cate Brunette Portrait" 
-              className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
-            />
+          <div className="aspect-[4/5] w-full max-w-sm mx-auto relative shadow-[0_20px_40px_rgba(0,0,0,0.4)] border-[18px] border-[#d4af37] [border-style:ridge] bg-[#3e2723] p-1.5">
+            <div className="w-full h-full overflow-hidden relative border-2 border-[#1a1110]">
+              <img 
+                src={headshot} 
+                alt="Cate Brunette Portrait" 
+                className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
+              />
+            </div>
           </div>
         </motion.div>
 
