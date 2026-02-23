@@ -1,0 +1,87 @@
+import { motion } from "framer-motion";
+import headshot from "@/assets/images/headshot.png";
+
+export default function About() {
+  return (
+    <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+        
+        <motion.div 
+          initial={{ opacity: 0, x: -40 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+          className="lg:col-span-5 lg:sticky lg:top-32"
+        >
+          <div className="aspect-[3/4] w-full overflow-hidden relative shadow-xl">
+            <img 
+              src={headshot} 
+              alt="Cate Brunette Portrait" 
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+            />
+            <div className="absolute bottom-6 left-6 text-white font-sans text-sm tracking-widest uppercase mix-blend-difference">
+              San Francisco, CA
+            </div>
+          </div>
+        </motion.div>
+
+        <motion.div 
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="lg:col-span-7 flex flex-col"
+        >
+          <h1 className="font-serif text-5xl md:text-6xl font-bold tracking-tighter mb-8 leading-tight">
+            I believe <span className="italic text-primary font-light">design</span> is the silent ambassador of your brand.
+          </h1>
+          
+          <div className="space-y-8 font-sans text-lg text-secondary font-light leading-relaxed">
+            <p>
+              Hi, I'm <strong className="font-medium text-foreground">Cate Brunette</strong>. I'm currently studying Advertising and Design at the University of San Francisco, exploring how visual communication can shape human connection and brand narratives.
+            </p>
+            <p>
+              My approach to design is deeply rooted in my artistic hobbies. When I'm not sketching wireframes or crafting campaign strategies, you can find me painting, exploring analog photography, or curating editorial layouts. These personal creative pursuits constantly feed back into my professional work, allowing me to bring a unique, artistic perspective to commercial design challenges.
+            </p>
+            <p>
+              I'm passionate about creating brand experiences that are not only aesthetically striking but also strategically sound. I believe the best advertising doesn't feel like an ad—it feels like a compelling story beautifully told.
+            </p>
+          </div>
+
+          <div className="mt-16 grid grid-cols-2 gap-8 border-t border-border pt-12">
+            <div>
+              <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-4 text-foreground">Experience</h3>
+              <ul className="space-y-3 font-serif text-secondary">
+                <li>Freelance Designer (2023 - Present)</li>
+                <li>USF Design Agency (2022 - 2024)</li>
+                <li>Creative Intern @ Studio X</li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-4 text-foreground">Expertise</h3>
+              <ul className="space-y-3 font-serif text-secondary">
+                <li>Art Direction</li>
+                <li>Brand Identity</li>
+                <li>Campaign Strategy</li>
+                <li>UI/UX Design</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div className="mt-16">
+            <a 
+              href="https://www.linkedin.com/in/cate-brunette-81209a344" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-foreground text-background font-sans text-sm uppercase tracking-widest hover:bg-primary transition-colors group"
+            >
+              Connect on LinkedIn
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
+                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </motion.div>
+
+      </div>
+    </div>
+  );
+}
