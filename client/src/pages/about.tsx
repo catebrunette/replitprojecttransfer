@@ -18,9 +18,6 @@ export default function About() {
               alt="Cate Brunette Portrait" 
               className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
             />
-            <div className="absolute bottom-6 left-6 text-white font-sans text-sm tracking-widest uppercase mix-blend-difference">
-              San Francisco, CA
-            </div>
           </div>
         </motion.div>
 
