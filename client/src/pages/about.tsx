@@ -28,10 +28,6 @@ export default function About() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="lg:col-span-8 flex flex-col"
         >
-          <h1 className="font-serif text-5xl md:text-6xl font-bold tracking-tighter mb-8 leading-tight">
-            I believe <span className="italic text-primary font-light">design</span> is the silent ambassador of your brand.
-          </h1>
-          
           <div className="space-y-8 font-sans text-lg text-secondary font-light leading-relaxed">
             <p>
               Hi, I'm <strong className="font-medium text-foreground">Cate Brunette</strong>. I'm currently a student at the University of San Francisco pursuing a BA in Advertising with a minor in Design. I'm passionate about exploring how visual communication can shape human connection and brand narratives.
