@@ -113,4 +113,13 @@
   .reveal-text {
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
   }
+  
+  .hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
 }
