@@ -4,19 +4,19 @@ import headshot from "@assets/IMG_2120_1771879725080.JPG";
 export default function About() {
   return (
     <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
         
         <motion.div 
           initial={{ opacity: 0, x: -40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
-          className="lg:col-span-5 lg:sticky lg:top-32"
+          className="lg:col-span-4 lg:sticky lg:top-32"
         >
-          <div className="aspect-[3/4] w-full overflow-hidden relative shadow-xl">
+          <div className="aspect-[4/5] w-full max-w-sm mx-auto overflow-hidden relative shadow-xl rounded-2xl">
             <img 
               src={headshot} 
               alt="Cate Brunette Portrait" 
-              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+              className="w-full h-full object-cover object-top scale-125 origin-top grayscale hover:grayscale-0 transition-all duration-700"
             />
             <div className="absolute bottom-6 left-6 text-white font-sans text-sm tracking-widest uppercase mix-blend-difference">
               San Francisco, CA
@@ -28,7 +28,7 @@ export default function About() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="lg:col-span-7 flex flex-col"
+          className="lg:col-span-8 flex flex-col"
         >
           <h1 className="font-serif text-5xl md:text-6xl font-bold tracking-tighter mb-8 leading-tight">
             I believe <span className="italic text-primary font-light">design</span> is the silent ambassador of your brand.
