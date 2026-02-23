@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import spotifyCampaign from "@/assets/images/spotify-campaign.png";
 import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
+import beyondCampaign from "@/assets/images/beyond-campaign.png";
 
 const projects = [
   {
@@ -20,6 +21,15 @@ const projects = [
     image: muttvilleCampaign,
     year: "2024",
     slides: Array.from({ length: 13 }, (_, i) => `/decks/muttville/slide-${String(i + 1).padStart(2, '0')}.png`)
+  },
+  {
+    id: 3,
+    title: "Beyond Meat - Yes, Meat Grows on Trees!",
+    category: "Brand Platform & Campaign",
+    description: "A creative brand platform for Beyond Meat that challenges old myths by positioning plant-based meat as natural and accessible as fruit on a branch. The campaign highlights that the real magic is in the field, not in the factory.",
+    image: beyondCampaign,
+    year: "2025",
+    slides: Array.from({ length: 7 }, (_, i) => `/decks/beyond/slide-${i + 1}.png`)
   }
 ];
 
