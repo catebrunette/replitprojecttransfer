@@ -36,33 +36,67 @@ export default function About() {
           
           <div className="space-y-8 font-sans text-lg text-secondary font-light leading-relaxed">
             <p>
-              Hi, I'm <strong className="font-medium text-foreground">Cate Brunette</strong>. I'm currently studying Advertising and Design at the University of San Francisco, exploring how visual communication can shape human connection and brand narratives.
+              Hi, I'm <strong className="font-medium text-foreground">Cate Brunette</strong>. I'm currently a student at the University of San Francisco pursuing a BA in Advertising with a minor in Design. I'm passionate about exploring how visual communication can shape human connection and brand narratives.
             </p>
             <p>
-              My approach to design is deeply rooted in my artistic hobbies. When I'm not sketching wireframes or crafting campaign strategies, you can find me painting, exploring analog photography, or curating editorial layouts. These personal creative pursuits constantly feed back into my professional work, allowing me to bring a unique, artistic perspective to commercial design challenges.
+              Beyond the classroom, I'm actively applying my skills as the Chief of Operations at Hilltop Ad Agency, the student-run agency at USF, where I collaborate with real clients to build campaigns. My approach to design blends strategic thinking with creative execution, drawing from my experience in social media content creation and hands-on customer service.
             </p>
             <p>
-              I'm passionate about creating brand experiences that are not only aesthetically striking but also strategically sound. I believe the best advertising doesn't feel like an ad—it feels like a compelling story beautifully told.
+              Whether I'm curating editorial layouts, editing short-form video content, or managing events, I strive to create brand experiences that are not only aesthetically striking but also strategically sound. I believe the best advertising doesn't feel like an ad—it feels like a compelling story beautifully told.
             </p>
           </div>
 
-          <div className="mt-16 grid grid-cols-2 gap-8 border-t border-border pt-12">
+          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-border pt-12">
             <div>
-              <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-4 text-foreground">Experience</h3>
-              <ul className="space-y-3 font-serif text-secondary">
-                <li>Freelance Designer (2023 - Present)</li>
-                <li>USF Design Agency (2022 - 2024)</li>
-                <li>Creative Intern @ Studio X</li>
-              </ul>
+              <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-8 text-foreground">Experience</h3>
+              <div className="space-y-8">
+                <div>
+                  <h4 className="font-serif text-xl font-medium text-foreground">Chief of Operations</h4>
+                  <p className="font-sans text-sm text-secondary mt-1">Hilltop Ad Agency • Aug 2025 - Present</p>
+                  <p className="font-sans text-sm font-light text-secondary mt-2">Managing schedules, social media, and collaborating with startups and non-profits on ad campaigns.</p>
+                </div>
+                <div>
+                  <h4 className="font-serif text-xl font-medium text-foreground">Social Media Volunteer</h4>
+                  <p className="font-sans text-sm text-secondary mt-1">Wild Women • Aug 2025 - Dec 2025</p>
+                  <p className="font-sans text-sm font-light text-secondary mt-2">Edited short-form video content and designed Canva graphics aligned with the organization's image.</p>
+                </div>
+                <div>
+                  <h4 className="font-serif text-xl font-medium text-foreground">Sales Associate</h4>
+                  <p className="font-sans text-sm text-secondary mt-1">Marine Layer • May 2025 - Present</p>
+                </div>
+                <div>
+                  <h4 className="font-serif text-xl font-medium text-foreground">Sales Associate</h4>
+                  <p className="font-sans text-sm text-secondary mt-1">Madewell • Jun 2023 - Aug 2024</p>
+                </div>
+              </div>
             </div>
-            <div>
-              <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-4 text-foreground">Expertise</h3>
-              <ul className="space-y-3 font-serif text-secondary">
-                <li>Art Direction</li>
-                <li>Brand Identity</li>
-                <li>Campaign Strategy</li>
-                <li>UI/UX Design</li>
-              </ul>
+            
+            <div className="space-y-12">
+              <div>
+                <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-8 text-foreground">Education</h3>
+                <div className="space-y-8">
+                  <div>
+                    <h4 className="font-serif text-xl font-medium text-foreground">University of San Francisco</h4>
+                    <p className="font-sans text-sm text-secondary mt-1">BA Advertising, Minor in Design<br/>2024 - 2027</p>
+                  </div>
+                  <div>
+                    <h4 className="font-serif text-xl font-medium text-foreground">University of Oregon</h4>
+                    <p className="font-sans text-sm text-secondary mt-1">2023 - 2024</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div>
+                <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-6 text-foreground">Skills & Tools</h3>
+                <ul className="space-y-3 font-sans text-secondary font-light">
+                  <li>• Adobe Illustrator & Photoshop</li>
+                  <li>• Canva Design</li>
+                  <li>• Social Media Strategy</li>
+                  <li>• Short-Form Video Editing</li>
+                  <li>• Project Organization</li>
+                  <li>• Customer Experience Focus</li>
+                </ul>
+              </div>
             </div>
           </div>
           
