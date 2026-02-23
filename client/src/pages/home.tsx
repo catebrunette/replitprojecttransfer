@@ -74,12 +74,6 @@ export default function Home() {
         </div>
       </div>
       
-      {/* Background typography decorative */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full text-center pointer-events-none select-none z-0 opacity-[0.03]">
-        <h2 className="font-serif text-[20vw] font-bold leading-none tracking-tighter whitespace-nowrap">
-          CREATIVE
-        </h2>
-      </div>
     </div>
   );
 }
