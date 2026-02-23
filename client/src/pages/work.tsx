@@ -89,13 +89,13 @@ export default function Work() {
                   <h4 className="font-sans text-sm uppercase tracking-widest text-foreground font-medium">Presentation Deck</h4>
                 </div>
                 
-                <div className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar">
+                <div className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar items-center">
                   {project.slides.map((slide, slideIndex) => (
-                    <div key={slideIndex} className="min-w-[85vw] md:min-w-[60vw] lg:min-w-[45vw] snap-center shrink-0">
+                    <div key={slideIndex} className="h-[400px] md:h-[500px] lg:h-[600px] snap-center shrink-0 flex items-center justify-center">
                       <img 
                         src={slide} 
                         alt={`Slide ${slideIndex + 1} of ${project.title}`}
-                        className="w-full h-auto rounded-lg shadow-md border border-border object-contain bg-white"
+                        className="h-full w-auto max-w-[85vw] rounded-lg shadow-md border border-border object-contain bg-white"
                         loading="lazy"
                       />
                     </div>
