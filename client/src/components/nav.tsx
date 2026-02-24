@@ -1,8 +1,19 @@
 import { Link, useLocation } from "wouter";
 import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
 
 export function Nav() {
   const [location] = useLocation();
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const links = [
     { href: "/", label: "Home" },
@@ -12,7 +23,7 @@ export function Nav() {
 
   return (
     <nav className="fixed top-0 w-full z-50 px-6 py-8 md:px-12 flex justify-between items-center text-foreground mix-blend-multiply">
-      <Link href="/" className="font-serif text-2xl font-bold tracking-tighter hover:opacity-70 transition-opacity">
+      <Link href="/" className={`font-serif text-2xl font-bold tracking-tighter transition-all duration-500 ${isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100 hover:opacity-70'}`}>
         CB.
       </Link>
       
