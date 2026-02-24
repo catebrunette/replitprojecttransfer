@@ -28,7 +28,7 @@ export function Nav() {
         CB.
       </Link>
       
-      <div className="flex gap-8 font-sans text-sm tracking-widest uppercase font-medium">
+      <div className={`flex gap-8 font-sans text-sm tracking-widest uppercase font-medium transition-all duration-500 ${isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
         {links.map((link) => (
           <Link key={link.href} href={link.href} className={`relative py-1 hover:text-primary transition-colors ${location === link.href ? 'text-primary' : 'text-foreground'}`}>
             {link.label}
