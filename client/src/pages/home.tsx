@@ -30,12 +30,12 @@ export default function Home() {
           </motion.div>
         </div>
 
-        <div className="lg:col-span-5 relative h-[500px] md:h-[600px] w-full flex justify-center items-center mt-12 lg:mt-0">
+        <div className="lg:col-span-5 relative h-[400px] md:h-[500px] w-full flex justify-center items-center mt-12 lg:mt-0">
            <motion.div 
              initial={{ opacity: 0, scale: 0.9, rotate: -5 }}
              animate={{ opacity: 1, scale: 1, rotate: 0 }}
              transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-             className="relative z-10 w-full max-w-md aspect-[3/4]"
+             className="relative z-10 w-full max-w-sm aspect-[3/4]"
            >
               <div className="w-full h-full overflow-hidden blob-shape shadow-2xl relative bg-muted">
                 <img 
