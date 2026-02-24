@@ -3,17 +3,17 @@ import headshot from "@assets/IMG_2120_1771879725080.JPG";
 
 export default function Home() {
   return (
-    <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 flex flex-col justify-center relative overflow-hidden">
-      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+    <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 flex flex-col justify-center relative overflow-hidden w-full max-w-[100vw]">
+      <div className="max-w-[1400px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
         
-        <div className="lg:col-span-7 flex flex-col z-20">
+        <div className="lg:col-span-7 flex flex-col z-20 overflow-visible">
           <motion.div 
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="overflow-hidden"
+            className="overflow-visible pr-4 md:pr-0"
           >
-            <h1 className="font-serif text-6xl md:text-[6rem] lg:text-[8.5rem] font-bold leading-[1.1] tracking-widest text-foreground mb-4">
+            <h1 className="font-serif text-[4.5rem] sm:text-7xl md:text-[6.5rem] lg:text-[7.5rem] xl:text-[8.5rem] font-bold leading-[1.1] tracking-widest text-foreground mb-4 w-full break-words">
               CATE<br/>BRUNETTE
             </h1>
           </motion.div>
