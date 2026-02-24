@@ -73,7 +73,7 @@ export default function Home() {
               transition={{ duration: 0.8, delay: index * 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="w-full flex justify-center"
             >
-              <div className="aspect-[4/5] w-full max-w-sm relative shadow-[0_30px_60px_rgba(0,0,0,0.7)] p-[12%] rounded-sm overflow-hidden flex items-center justify-center group cursor-pointer">
+              <div className="aspect-[4/5] w-full max-w-sm relative p-[12%] rounded-sm overflow-hidden flex items-center justify-center group cursor-pointer mix-blend-multiply">
                 {/* Gold frame background */}
                 <div 
                   className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover transition-transform duration-700 group-hover:scale-105"
