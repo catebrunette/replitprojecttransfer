@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 import headshot from "@assets/IMG_2120_1771879725080.JPG";
+import goldFrame from "@assets/601R-AG__74790_1771884712204.jpg";
 
 export default function Home() {
   return (
-    <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 flex flex-col justify-center relative overflow-hidden w-full max-w-[100vw]">
-      <div className="max-w-[1400px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+    <div className="min-h-screen pt-32 pb-32 px-6 md:px-12 flex flex-col relative overflow-hidden w-full max-w-[100vw]">
+      <div className="max-w-[1400px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center min-h-[75vh] relative z-10">
         
         <div className="lg:col-span-7 flex flex-col z-20 overflow-visible">
           <motion.div 
@@ -57,6 +58,42 @@ export default function Home() {
              transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
              className="absolute bottom-0 left-10 w-32 h-32 border border-secondary/30 rounded-full pointer-events-none"
            />
+        </div>
+      </div>
+      
+      {/* Gallery Section with Gold Frames */}
+      <div className="max-w-[1400px] mx-auto w-full mt-24 lg:mt-32 relative z-10 pb-20">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
+          {[1, 2, 3].map((item, index) => (
+            <motion.div 
+              key={item}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.8, delay: index * 0.2, ease: [0.16, 1, 0.3, 1] }}
+              className="w-full flex justify-center"
+            >
+              <div className="aspect-[4/5] w-full max-w-sm relative shadow-[0_30px_60px_rgba(0,0,0,0.7)] p-[12%] rounded-sm overflow-hidden flex items-center justify-center group cursor-pointer">
+                {/* Gold frame background */}
+                <div 
+                  className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover transition-transform duration-700 group-hover:scale-105"
+                  style={{ backgroundImage: `url(${goldFrame})` }}
+                ></div>
+                
+                {/* Image container that sits inside the frame */}
+                <div className="w-[82%] h-[82%] relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] bg-[#1a1110] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500 group-hover:bg-[#2a1d1c]">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white/30 mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:text-white/50">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  </svg>
+                  <p className="text-white/40 font-sans text-xs tracking-widest uppercase text-center px-4 transition-opacity duration-300 group-hover:text-white/60">
+                    Place Image Here
+                  </p>
+                  {/* Subtle glass reflection overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
+                </div>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
       
