@@ -13,7 +13,7 @@ export default function Home() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="overflow-hidden"
           >
-            <h1 className="font-serif text-7xl md:text-[8rem] lg:text-[10rem] font-bold leading-[0.85] tracking-tighter text-foreground mb-4">
+            <h1 className="font-serif text-6xl md:text-[6rem] lg:text-[8.5rem] font-bold leading-[1.1] tracking-widest text-foreground mb-4">
               CATE<br/>BRUNETTE
             </h1>
           </motion.div>
