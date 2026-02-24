@@ -81,7 +81,7 @@ export default function Home() {
                 ></div>
                 
                 {/* Image container that sits inside the frame */}
-                <div className="w-[82%] h-[82%] relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] bg-[#1a1110] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500 group-hover:bg-[#2a1d1c]">
+                <div className="w-full h-full relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] bg-[#1a1110] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500 group-hover:bg-[#2a1d1c]">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white/30 mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:text-white/50">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
