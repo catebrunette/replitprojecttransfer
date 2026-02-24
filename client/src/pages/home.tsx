@@ -27,20 +27,6 @@ export default function Home() {
               Advertising & Design Student crafting visual narratives at the University of San Francisco.
             </p>
           </motion.div>
-          
-          <motion.div
-             initial={{ opacity: 0 }}
-             animate={{ opacity: 1 }}
-             transition={{ duration: 1, delay: 0.4 }}
-             className="mt-12 flex gap-8"
-          >
-             <a href="/work" className="font-sans text-sm tracking-widest uppercase font-medium border-b border-primary text-primary pb-1 hover:text-foreground hover:border-foreground transition-colors">
-               View Selected Works
-             </a>
-             <a href="/about" className="font-sans text-sm tracking-widest uppercase font-medium border-b border-transparent text-secondary pb-1 hover:text-foreground hover:border-foreground transition-colors">
-               Read My Story
-             </a>
-          </motion.div>
         </div>
 
         <div className="lg:col-span-5 relative h-[500px] md:h-[600px] w-full flex justify-center items-center mt-12 lg:mt-0">
