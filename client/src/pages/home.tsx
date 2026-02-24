@@ -61,6 +61,24 @@ export default function Home() {
         </div>
       </div>
       
+      {/* Scroll Indicator */}
+      <motion.div 
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1.5, duration: 1 }}
+        className="absolute bottom-8 lg:bottom-12 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-secondary/70 pointer-events-none"
+      >
+        <span className="font-sans text-[10px] tracking-[0.2em] uppercase">Scroll</span>
+        <motion.div
+          animate={{ y: [0, 8, 0] }}
+          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+        >
+          <svg width="16" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 4V20M12 20L6 14M12 20L18 14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+          </svg>
+        </motion.div>
+      </motion.div>
+      
       {/* Gallery Section with Gold Frames */}
       <div className="max-w-[1400px] mx-auto w-full mt-24 lg:mt-32 relative z-10 pb-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
