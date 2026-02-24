@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import About from "@/pages/about";
 import Work from "@/pages/work";
+import Art from "@/pages/art";
 import { Nav } from "@/components/nav";
 
 function Router() {
@@ -18,6 +19,7 @@ function Router() {
           <Route path="/" component={Home} />
           <Route path="/about" component={About} />
           <Route path="/work" component={Work} />
+          <Route path="/art" component={Art} />
           <Route component={NotFound} />
         </Switch>
       </main>
