@@ -66,7 +66,7 @@ export default function Home() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.5, duration: 1 }}
-        className="absolute bottom-8 lg:bottom-12 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-secondary/70 pointer-events-none"
+        className="w-full flex flex-col items-center gap-2 text-secondary/70 pointer-events-none mt-8 mb-4"
       >
         <span className="font-sans text-[10px] tracking-[0.2em] uppercase">Scroll</span>
         <motion.div
