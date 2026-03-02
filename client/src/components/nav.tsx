@@ -17,9 +17,6 @@ export function Nav() {
 
   const links = [
     { href: "/", label: "Home" },
-    { href: "/work", label: "Work" },
-    { href: "/art", label: "Art" },
-    { href: "/about", label: "About" },
   ];
 
   return (
