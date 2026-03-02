@@ -3,7 +3,7 @@ import spotifyCampaign from "@/assets/images/spotify-campaign.png";
 import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
 import beyondCampaign from "@/assets/images/beyond-campaign.png";
 
-const projects = [
+const advertisingProjects = [
   {
     id: 1,
     title: "Spotify - New Vibe",
@@ -33,6 +33,18 @@ const projects = [
   }
 ];
 
+const designProjects = [
+  {
+    id: 4,
+    title: "Placeholder Design Project",
+    category: "Brand Identity / Visual Design",
+    description: "This is a placeholder for your design work. You can add your graphic design, UI/UX, or branding projects here.",
+    image: "", // placeholder
+    year: "2025",
+    slides: [] // Add slide paths here when ready
+  }
+];
+
 export default function Work() {
   return (
     <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
@@ -48,56 +60,91 @@ export default function Work() {
         </p>
       </motion.div>
 
-      <div className="flex flex-col gap-32 lg:gap-40">
-        {projects.map((project, index) => (
-          <motion.div 
-            key={project.id}
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: index * 0.2 }}
-            className="group flex flex-col"
-          >
-            <div className="flex flex-col items-start w-full justify-center mb-12">
-              <div className="flex flex-col items-start w-full">
-                <span className="font-sans text-sm font-light text-muted-foreground mb-4">{project.year}</span>
-                <h3 className="font-serif text-4xl lg:text-5xl font-bold group-hover:text-primary transition-colors tracking-tight leading-none">{project.title}</h3>
-                <p className="font-sans text-sm text-secondary tracking-[0.2em] uppercase mt-6 border-b border-border pb-4 w-full">{project.category}</p>
+      <div className="mb-24">
+        <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4">ADVERTISING</h2>
+        <div className="flex flex-col gap-32 lg:gap-40">
+          {advertisingProjects.map((project, index) => (
+            <motion.div 
+              key={project.id}
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: index * 0.2 }}
+              className="group flex flex-col"
+            >
+              <div className="flex flex-col items-start w-full justify-center mb-12">
+                <div className="flex flex-col items-start w-full">
+                  <span className="font-sans text-sm font-light text-muted-foreground mb-4">{project.year}</span>
+                  <h3 className="font-serif text-4xl lg:text-5xl font-bold group-hover:text-primary transition-colors tracking-tight leading-none">{project.title}</h3>
+                  <p className="font-sans text-sm text-secondary tracking-[0.2em] uppercase mt-6 border-b border-border pb-4 w-full">{project.category}</p>
+                </div>
+                <p className="font-sans text-lg text-secondary font-light mt-8 leading-relaxed">
+                  {project.description}
+                </p>
               </div>
-              <p className="font-sans text-lg text-secondary font-light mt-8 leading-relaxed">
-                {project.description}
-              </p>
-            </div>
-            
-            {project.slides && project.slides.length > 0 && (
-              <div className="mt-8 w-full border border-border/50 bg-background/50 p-6 md:p-10 rounded-2xl shadow-sm">
-                <div className="flex items-center gap-3 mb-8">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
-                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                    <line x1="3" y1="9" x2="21" y2="9"></line>
-                    <line x1="9" y1="21" x2="9" y2="9"></line>
-                  </svg>
-                  <h4 className="font-sans text-sm uppercase tracking-widest text-foreground font-medium">Presentation Deck</h4>
+              
+              {project.slides && project.slides.length > 0 && (
+                <div className="mt-8 w-full border border-border/50 bg-background/50 p-6 md:p-10 rounded-2xl shadow-sm">
+                  <div className="flex items-center gap-3 mb-8">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
+                      <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                      <line x1="3" y1="9" x2="21" y2="9"></line>
+                      <line x1="9" y1="21" x2="9" y2="9"></line>
+                    </svg>
+                    <h4 className="font-sans text-sm uppercase tracking-widest text-foreground font-medium">Presentation Deck</h4>
+                  </div>
+                  
+                  <div className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar items-center">
+                    {project.slides.map((slide, slideIndex) => (
+                      <div key={slideIndex} className="h-[400px] md:h-[500px] lg:h-[600px] snap-center shrink-0 flex items-center justify-center">
+                        <img 
+                          src={slide} 
+                          alt={`Slide ${slideIndex + 1} of ${project.title}`}
+                          className="h-full w-auto max-w-[85vw] rounded-lg shadow-md border border-border object-contain bg-white"
+                          loading="lazy"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                  <div className="flex justify-center mt-2">
+                    <p className="font-sans text-xs text-muted-foreground uppercase tracking-widest">Swipe to view more slides</p>
+                  </div>
                 </div>
-                
-                <div className="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar items-center">
-                  {project.slides.map((slide, slideIndex) => (
-                    <div key={slideIndex} className="h-[400px] md:h-[500px] lg:h-[600px] snap-center shrink-0 flex items-center justify-center">
-                      <img 
-                        src={slide} 
-                        alt={`Slide ${slideIndex + 1} of ${project.title}`}
-                        className="h-full w-auto max-w-[85vw] rounded-lg shadow-md border border-border object-contain bg-white"
-                        loading="lazy"
-                      />
-                    </div>
-                  ))}
+              )}
+            </motion.div>
+          ))}
+        </div>
+      </div>
+
+      <div>
+        <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4">DESIGN</h2>
+        <div className="flex flex-col gap-32 lg:gap-40">
+          {designProjects.map((project, index) => (
+            <motion.div 
+              key={project.id}
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: index * 0.2 }}
+              className="group flex flex-col"
+            >
+              <div className="flex flex-col items-start w-full justify-center mb-12">
+                <div className="flex flex-col items-start w-full">
+                  <span className="font-sans text-sm font-light text-muted-foreground mb-4">{project.year}</span>
+                  <h3 className="font-serif text-4xl lg:text-5xl font-bold group-hover:text-primary transition-colors tracking-tight leading-none">{project.title}</h3>
+                  <p className="font-sans text-sm text-secondary tracking-[0.2em] uppercase mt-6 border-b border-border pb-4 w-full">{project.category}</p>
                 </div>
-                <div className="flex justify-center mt-2">
-                  <p className="font-sans text-xs text-muted-foreground uppercase tracking-widest">Swipe to view more slides</p>
+                <p className="font-sans text-lg text-secondary font-light mt-8 leading-relaxed">
+                  {project.description}
+                </p>
+              </div>
+              
+              <div className="w-full aspect-video bg-muted border border-border/50 rounded-2xl flex items-center justify-center overflow-hidden relative">
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="font-sans text-sm text-muted-foreground tracking-widest uppercase">Images Coming Soon</span>
                 </div>
               </div>
-            )}
-          </motion.div>
-        ))}
+            </motion.div>
+          ))}
+        </div>
       </div>
     </div>
   );
