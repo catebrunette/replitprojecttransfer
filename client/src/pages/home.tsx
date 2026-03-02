@@ -1,6 +1,9 @@
 import { motion } from "framer-motion";
 import headshot from "@assets/IMG_2120_1771879725080.JPG";
 import goldFrame from "@assets/601R-AG__74790_1771884712204.jpg";
+import frameImg1 from "@assets/lea-dr-001.jpg";
+import frameImg2 from "@assets/lea-dr-002.jpg";
+import frameImg3 from "@assets/lea-dr-005.jpg";
 
 export default function Home() {
   return (
@@ -82,9 +85,13 @@ export default function Home() {
       {/* Gallery Section with Gold Frames */}
       <div className="max-w-[1400px] mx-auto w-full mt-24 lg:mt-32 relative z-10 pb-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
-          {[1, 2, 3].map((item, index) => (
+          {[
+            { id: 1, img: frameImg1 },
+            { id: 2, img: frameImg2 },
+            { id: 3, img: frameImg3 }
+          ].map((item, index) => (
             <motion.div 
-              key={item}
+              key={item.id}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
@@ -99,13 +106,12 @@ export default function Home() {
                 ></div>
                 
                 {/* Image container that sits inside the frame */}
-                <div className="w-full h-full relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] bg-[#1a1110] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500 group-hover:bg-[#2a1d1c]">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white/30 mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:text-white/50">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                  <p className="text-white/40 font-sans text-xs tracking-widest uppercase text-center px-4 transition-opacity duration-300 group-hover:text-white/60">
-                    Place Image Here
-                  </p>
+                <div className="w-full h-full relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500">
+                  <img 
+                    src={item.img} 
+                    alt={`Gallery Image ${item.id}`} 
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
                   {/* Subtle glass reflection overlay */}
                   <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
                 </div>
