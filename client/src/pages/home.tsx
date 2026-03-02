@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "wouter";
 import headshot from "@assets/IMG_2120_1771879725080.JPG";
 import goldFrame from "@assets/601R-AG__74790_1771884712204.jpg";
 import frameImg1 from "@assets/lea-dr-001.jpg";
@@ -86,9 +87,9 @@ export default function Home() {
       <div className="max-w-[1400px] mx-auto w-full mt-24 lg:mt-32 relative z-10 pb-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
           {[
-            { id: 1, img: frameImg1 },
-            { id: 2, img: frameImg2 },
-            { id: 3, img: frameImg3 }
+            { id: 1, img: frameImg1, link: "/about", label: "ABOUT" },
+            { id: 2, img: frameImg2, link: "/work", label: "WORK" },
+            { id: 3, img: frameImg3, link: "/art", label: "ART" }
           ].map((item, index) => (
             <motion.div 
               key={item.id}
@@ -96,26 +97,33 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.8, delay: index * 0.2, ease: [0.16, 1, 0.3, 1] }}
-              className="w-full flex justify-center"
+              className="w-full flex flex-col items-center"
             >
-              <div className="aspect-[4/5] w-full max-w-sm relative p-[12%] rounded-sm overflow-hidden flex items-center justify-center group cursor-pointer mix-blend-multiply">
-                {/* Gold frame background */}
-                <div 
-                  className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover transition-transform duration-700 group-hover:scale-105"
-                  style={{ backgroundImage: `url(${goldFrame})` }}
-                ></div>
-                
-                {/* Image container that sits inside the frame */}
-                <div className="w-full h-full relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500">
-                  <img 
-                    src={item.img} 
-                    alt={`Gallery Image ${item.id}`} 
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  {/* Subtle glass reflection overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
+              <Link href={item.link}>
+                <div className="aspect-[4/5] w-full max-w-sm relative p-[12%] rounded-sm overflow-hidden flex items-center justify-center group cursor-pointer mix-blend-multiply mb-6">
+                  {/* Gold frame background */}
+                  <div 
+                    className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover transition-transform duration-700 group-hover:scale-105"
+                    style={{ backgroundImage: `url(${goldFrame})` }}
+                  ></div>
+                  
+                  {/* Image container that sits inside the frame */}
+                  <div className="w-full h-full relative z-10 shadow-[inset_0_10px_30px_rgba(0,0,0,0.8),0_0_10px_rgba(0,0,0,0.5)] flex flex-col items-center justify-center overflow-hidden transition-colors duration-500">
+                    <img 
+                      src={item.img} 
+                      alt={`Gallery Image ${item.id}`} 
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    />
+                    {/* Subtle glass reflection overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none mix-blend-overlay"></div>
+                  </div>
                 </div>
-              </div>
+              </Link>
+              <Link href={item.link}>
+                <h3 className="font-serif text-2xl tracking-widest text-foreground hover:text-primary transition-colors cursor-pointer">
+                  {item.label}
+                </h3>
+              </Link>
             </motion.div>
           ))}
         </div>
