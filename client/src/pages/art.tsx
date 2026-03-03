@@ -1,13 +1,19 @@
 import { motion } from "framer-motion";
+import art0 from "@assets/lea-dr-000.jpg";
+import art1 from "@assets/lea-dr-001.jpg";
+import art2 from "@assets/lea-dr-002.jpg";
+import art3 from "@assets/lea-dr-003.jpg";
+import art4 from "@assets/lea-dr-004.jpg";
+import art5 from "@assets/lea-dr-005.jpg";
 
 export default function Art() {
   const artworks = [
-    { id: 1, title: "Abstract Study 01", aspect: "aspect-square" },
-    { id: 2, title: "Figure Drawing", aspect: "aspect-[3/4]" },
-    { id: 3, title: "Color Theory", aspect: "aspect-[4/3]" },
-    { id: 4, title: "Digital Portrait", aspect: "aspect-[4/5]" },
-    { id: 5, title: "Landscape Sktech", aspect: "aspect-video" },
-    { id: 6, title: "Typography Poster", aspect: "aspect-square" },
+    { id: 1, title: "Artwork 1", image: art0, aspect: "aspect-[3/4]" },
+    { id: 2, title: "Artwork 2", image: art1, aspect: "aspect-[3/4]" },
+    { id: 3, title: "Artwork 3", image: art2, aspect: "aspect-square" },
+    { id: 4, title: "Artwork 4", image: art3, aspect: "aspect-square" },
+    { id: 5, title: "Artwork 5", image: art4, aspect: "aspect-[4/3]" },
+    { id: 6, title: "Artwork 6", image: art5, aspect: "aspect-[3/4]" },
   ];
 
   return (
@@ -37,12 +43,22 @@ export default function Art() {
           >
             {/* Placeholder container */}
             <div className="absolute inset-0 bg-[#1a1110] flex flex-col items-center justify-center transition-transform duration-700 group-hover:scale-105">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white/30 mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:text-white/50">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-              </svg>
-              <p className="text-white/40 font-sans text-xs tracking-widest uppercase text-center px-4 transition-opacity duration-300 group-hover:text-white/60">
-                Upload Art
-              </p>
+              {art.image ? (
+                <img 
+                  src={art.image} 
+                  alt={art.title} 
+                  className="w-full h-full object-cover"
+                />
+              ) : (
+                <>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white/30 mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:text-white/50">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  </svg>
+                  <p className="text-white/40 font-sans text-xs tracking-widest uppercase text-center px-4 transition-opacity duration-300 group-hover:text-white/60">
+                    Upload Art
+                  </p>
+                </>
+              )}
             </div>
             
             {/* Overlay with title on hover */}
