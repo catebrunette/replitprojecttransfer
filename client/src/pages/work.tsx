@@ -49,7 +49,7 @@ const designProjects = [
     id: 5,
     title: "Jane Goodall Activism Icons",
     category: "Iconography / Vector Design",
-    description: "An activism project on Jane Goodall where I had to create three icons based on her activism. The first icon is based on \"The Jane Goodall Institute\", the second on her program \"Roots and Shoots\", and the third on her book \"In the Shadow of Man\".",
+    description: "An activism project on Jane Goodall where I had to create three icons based on her activism using Adobe Illustrator. The first icon is based on \"The Jane Goodall Institute\", the second on her program \"Roots and Shoots\", and the third on her book \"In the Shadow of Man\".",
     image: janeGoodallIcons,
     year: "2025",
     slides: []
