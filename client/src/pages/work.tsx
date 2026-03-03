@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import spotifyCampaign from "@/assets/images/spotify-campaign.png";
 import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
-import beyondCampaign from "@/assets/images/beyond-campaign.png";
 import knivesOutPoster from "@assets/knives-out-poster.jpg";
 import janeGoodallIcons from "@assets/jane-goodall-icons.jpg";
 
@@ -26,12 +25,12 @@ const advertisingProjects = [
   },
   {
     id: 3,
-    title: "Beyond Meat - Yes, Meat Grows on Trees!",
-    category: "Brand Platform & Campaign",
-    description: "A creative brand platform for Beyond Meat that challenges old myths by positioning plant-based meat as natural and accessible as fruit on a branch. The campaign highlights that the real magic is in the field, not in the factory.",
-    image: beyondCampaign,
+    title: "Haight Ashbury Food Program X Butter & Crumble",
+    category: "Partnership Campaign",
+    description: "A pop-up collaboration campaign where the community pays for a Butter & Crumble box using pantry items. By transforming brand scarcity into a community-driven incentive system, we aimed to address the food shortages the Haight Ashbury Food Program faces.",
+    image: null,
     year: "2025",
-    slides: Array.from({ length: 7 }, (_, i) => `/decks/beyond/slide-${i + 1}.png`)
+    slides: Array.from({ length: 12 }, (_, i) => `/decks/hafp/slide-${String(i).padStart(2, '0')}.png`)
   }
 ];
 
