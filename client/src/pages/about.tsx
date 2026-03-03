@@ -33,7 +33,7 @@ export default function About() {
               Hi, I'm <strong className="font-medium text-foreground">Cate Brunette</strong>. I'm currently a student at the University of San Francisco pursuing a BA in Advertising with a minor in Design. I'm passionate about exploring how visual communication can shape human connection and brand narratives.
             </p>
             <p>
-              Beyond the classroom, I'm actively applying my skills as the Chief of Operations at Hilltop Ad Agency, the student-run agency at USF, where I collaborate with real clients to build campaigns. My approach to design blends strategic thinking with creative execution, drawing from my experience in social media content creation and hands-on customer service.
+              Beyond the classroom, I'm actively applying my skills as the Chief of Operations at Hilltop Ad Agency, the student-run agency at USF, where I collaborate with real clients to build campaigns. My approach to design blends strategic thinking with creative execution, drawing from my experience working with clients and hands-on customer service.
             </p>
             <p>
               Whether I'm curating editorial layouts, editing short-form video content, or managing events, I strive to create brand experiences that are not only aesthetically striking but also strategically sound. I believe the best advertising doesn't feel like an ad—it feels like a compelling story beautifully told.
