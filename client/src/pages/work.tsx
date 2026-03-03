@@ -58,18 +58,6 @@ const designProjects = [
 export default function Work() {
   return (
     <div className="min-h-screen pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
-      <motion.div 
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        className="mb-16 md:mb-24"
-      >
-        <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter">SELECTED WORKS</h1>
-        <p className="font-sans text-secondary mt-6 max-w-xl text-lg font-light">
-          A collection of my recent advertising and design projects.
-        </p>
-      </motion.div>
-
       <div className="mb-24">
         <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4">ADVERTISING</h2>
         <div className="flex flex-col gap-32 lg:gap-40">
