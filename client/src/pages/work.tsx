@@ -64,14 +64,14 @@ export default function Work() {
         transition={{ duration: 0.6 }}
         className="mb-16 md:mb-24"
       >
-        <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter text-[#FFB6C1]">SELECTED WORKS</h1>
+        <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter text-[#5E1914]">SELECTED WORKS</h1>
         <p className="font-sans text-secondary mt-6 max-w-xl text-lg font-light">
           A collection of my recent advertising and design projects.
         </p>
       </motion.div>
 
       <div className="mb-24">
-        <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4">ADVERTISING</h2>
+        <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4 text-[#5E1914]">ADVERTISING</h2>
         <div className="flex flex-col gap-32 lg:gap-40">
           {advertisingProjects.map((project, index) => (
             <motion.div 
@@ -126,7 +126,7 @@ export default function Work() {
       </div>
 
       <div>
-        <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4">DESIGN</h2>
+        <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12 border-b border-border pb-4 text-[#5E1914]">DESIGN</h2>
         <div className="flex flex-col gap-32 lg:gap-40">
           {designProjects.map((project, index) => (
             <motion.div 
