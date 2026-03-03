@@ -3,6 +3,7 @@ import spotifyCampaign from "@/assets/images/spotify-campaign.png";
 import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
 import beyondCampaign from "@/assets/images/beyond-campaign.png";
 import knivesOutPoster from "@assets/knives-out-poster.jpg";
+import janeGoodallIcons from "@assets/jane-goodall-icons.jpg";
 
 const advertisingProjects = [
   {
@@ -41,6 +42,15 @@ const designProjects = [
     category: "Movie Poster",
     description: "My own take on a movie poster for the movie \"Knives Out\", using Adobe Illustrator.",
     image: knivesOutPoster,
+    year: "2025",
+    slides: []
+  },
+  {
+    id: 5,
+    title: "Jane Goodall Activism Icons",
+    category: "Iconography / Vector Design",
+    description: "An activism project on Jane Goodall where I had to create three icons based on her activism. The first icon is based on \"The Jane Goodall Institute\", the second on her program \"Roots and Shoots\", and the third on her book \"In the Shadow of Man\".",
+    image: janeGoodallIcons,
     year: "2025",
     slides: []
   }
