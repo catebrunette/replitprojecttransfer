@@ -64,7 +64,7 @@ export default function Work() {
         transition={{ duration: 0.6 }}
         className="mb-16 md:mb-24"
       >
-        <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter">SELECTED WORKS</h1>
+        <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter text-[#E0B0FF]">SELECTED WORKS</h1>
         <p className="font-sans text-secondary mt-6 max-w-xl text-lg font-light">
           A collection of my recent advertising and design projects.
         </p>
