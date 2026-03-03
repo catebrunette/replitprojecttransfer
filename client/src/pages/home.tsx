@@ -29,7 +29,7 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
           >
             <p className="font-sans text-xl md:text-2xl font-light text-secondary max-w-lg mt-6">
-              Advertising & Design Student crafting visual narratives at the University of San Francisco.
+              Advertising and Design student at the University of San Francisco.
             </p>
           </motion.div>
         </div>
