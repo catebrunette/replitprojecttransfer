@@ -28,7 +28,7 @@ export default function Art() {
           Artwork
         </h1>
         <p className="font-sans text-xl text-secondary max-w-2xl font-light">
-          A collection of personal explorations, sketches, and visual experiments in different mediums.
+          A collection of personal artwork in different mediums.
         </p>
       </motion.div>
 
