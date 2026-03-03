@@ -8,12 +8,12 @@ import art5 from "@assets/lea-dr-005.jpg";
 
 export default function Art() {
   const artworks = [
-    { id: 1, title: "Artwork 1", image: art0, aspect: "aspect-[3/4]" },
-    { id: 2, title: "Artwork 2", image: art1, aspect: "aspect-[3/4]" },
-    { id: 3, title: "Artwork 3", image: art2, aspect: "aspect-square" },
-    { id: 4, title: "Artwork 4", image: art3, aspect: "aspect-square" },
-    { id: 5, title: "Artwork 5", image: art4, aspect: "aspect-[4/3]" },
-    { id: 6, title: "Artwork 6", image: art5, aspect: "aspect-[3/4]" },
+    { id: 1, title: "Artwork 1", image: art0, aspect: "aspect-[1841/1423]" },
+    { id: 2, title: "Artwork 2", image: art1, aspect: "aspect-[1740/2405]" },
+    { id: 3, title: "Artwork 3", image: art2, aspect: "aspect-[1626/2342]" }, // Street sign image - exact aspect ratio to show full painting
+    { id: 4, title: "Artwork 4", image: art3, aspect: "aspect-[1791/1307]" },
+    { id: 5, title: "Artwork 5", image: art4, aspect: "aspect-[1327/1820]" },
+    { id: 6, title: "Artwork 6", image: art5, aspect: "aspect-[1627/1242]" },
   ];
 
   return (
