@@ -56,7 +56,7 @@ export default function Work() {
       >
         <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tighter">SELECTED WORKS</h1>
         <p className="font-sans text-secondary mt-6 max-w-xl text-lg font-light">
-          A curated collection of my recent projects exploring the intersection of advertising strategy, visual design, and interactive experiences.
+          A collection of my recent advertising and design projects.
         </p>
       </motion.div>
 
