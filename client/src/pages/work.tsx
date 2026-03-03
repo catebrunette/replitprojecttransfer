@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import spotifyCampaign from "@/assets/images/spotify-campaign.png";
 import muttvilleCampaign from "@/assets/images/muttville-campaign.png";
 import beyondCampaign from "@/assets/images/beyond-campaign.png";
+import knivesOutPoster from "@assets/knives-out-poster.jpg";
 
 const advertisingProjects = [
   {
@@ -36,12 +37,12 @@ const advertisingProjects = [
 const designProjects = [
   {
     id: 4,
-    title: "Placeholder Design Project",
-    category: "Brand Identity / Visual Design",
-    description: "This is a placeholder for your design work. You can add your graphic design, UI/UX, or branding projects here.",
-    image: "", // placeholder
+    title: "Knives Out",
+    category: "Movie Poster",
+    description: "My own take on a movie poster for the movie \"Knives Out\", using Adobe Illustrator.",
+    image: knivesOutPoster,
     year: "2025",
-    slides: [] // Add slide paths here when ready
+    slides: []
   }
 ];
 
@@ -137,11 +138,21 @@ export default function Work() {
                 </p>
               </div>
               
-              <div className="w-full aspect-video bg-muted border border-border/50 rounded-2xl flex items-center justify-center overflow-hidden relative">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-sans text-sm text-muted-foreground tracking-widest uppercase">Images Coming Soon</span>
+              {project.image ? (
+                <div className="w-full flex justify-center bg-muted/50 border border-border/50 rounded-2xl overflow-hidden p-6 md:p-12">
+                  <img 
+                    src={project.image} 
+                    alt={project.title}
+                    className="max-h-[80vh] w-auto object-contain shadow-2xl rounded-sm"
+                  />
                 </div>
-              </div>
+              ) : (
+                <div className="w-full aspect-video bg-muted border border-border/50 rounded-2xl flex items-center justify-center overflow-hidden relative">
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <span className="font-sans text-sm text-muted-foreground tracking-widest uppercase">Images Coming Soon</span>
+                  </div>
+                </div>
+              )}
             </motion.div>
           ))}
         </div>
