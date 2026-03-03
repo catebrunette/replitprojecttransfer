@@ -36,7 +36,7 @@ export default function About() {
               Beyond the classroom, I'm actively applying my skills as the Chief of Operations at Hilltop Ad Agency, the student-run agency at USF, where I collaborate with real clients to build campaigns. My approach to design blends strategic thinking with creative execution, drawing from my experience working with clients and hands-on customer service.
             </p>
             <p>
-              Whether I'm curating editorial layouts, editing short-form video content, or managing events, I strive to create brand experiences that are not only aesthetically striking but also strategically sound. I believe the best advertising doesn't feel like an ad—it feels like a compelling story beautifully told.
+              I enjoy being creative in my work and strive to work hard in everything I do. I believe that the best advertising is innovative and unique and tells a story.
             </p>
           </div>
 
