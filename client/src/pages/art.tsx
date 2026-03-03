@@ -42,7 +42,7 @@ export default function Art() {
             className={`w-full relative group cursor-pointer overflow-hidden bg-muted break-inside-avoid ${art.aspect}`}
           >
             {/* Placeholder container */}
-            <div className="absolute inset-0 bg-[#1a1110] flex flex-col items-center justify-center transition-transform duration-700 group-hover:scale-105">
+            <div className="absolute inset-0 bg-[#1a1110] flex flex-col items-center justify-center">
               {art.image ? (
                 <img 
                   src={art.image} 
