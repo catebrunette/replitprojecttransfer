@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import headshot from "@assets/IMG_2120_1771879725080.JPG";
+import headshot from "@assets/IMG_0652_1775499299327.jpg";
 import resumePdf from "@assets/Cate_Brunette_Resume_(3)_1771884421931.pdf";
 
 export default function About() {
