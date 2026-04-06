@@ -81,17 +81,6 @@ export default function About() {
               </div>
               
               <div>
-                <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-6 text-foreground">Contact</h3>
-                <ul className="space-y-3 font-sans text-secondary font-light">
-                  <li>
-                    <a href="mailto:catebrunette@icloud.com" className="hover:text-primary transition-colors">
-                      catebrunette@icloud.com
-                    </a>
-                  </li>
-                </ul>
-              </div>
-              
-              <div>
                 <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-6 text-foreground">Skills & Tools</h3>
                 <ul className="space-y-3 font-sans text-secondary font-light">
                   <li>• Adobe Illustrator & Photoshop</li>
@@ -131,6 +120,64 @@ export default function About() {
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
             </a>
+          </div>
+
+          {/* Contact Form Section */}
+          <div className="mt-24 pt-16 border-t border-border">
+            <h3 className="font-serif text-3xl font-medium text-foreground mb-6">Get in Touch</h3>
+            <p className="font-sans text-secondary font-light mb-10 max-w-2xl">
+              Interested in collaborating or just want to say hi? Send me a message below and it will go straight to my inbox.
+            </p>
+            <form 
+              action="https://formsubmit.co/catebrunette@icloud.com" 
+              method="POST" 
+              className="space-y-6 max-w-2xl"
+            >
+              <input type="hidden" name="_captcha" value="false" />
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                  <label htmlFor="name" className="font-sans text-sm tracking-widest uppercase text-foreground">Name</label>
+                  <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    required 
+                    className="w-full bg-transparent border border-border px-4 py-3 font-sans text-foreground focus:outline-none focus:border-primary transition-colors"
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label htmlFor="email" className="font-sans text-sm tracking-widest uppercase text-foreground">Email</label>
+                  <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    required 
+                    className="w-full bg-transparent border border-border px-4 py-3 font-sans text-foreground focus:outline-none focus:border-primary transition-colors"
+                  />
+                </div>
+              </div>
+              <div className="space-y-2">
+                <label htmlFor="message" className="font-sans text-sm tracking-widest uppercase text-foreground">Message</label>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  rows={5} 
+                  required 
+                  className="w-full bg-transparent border border-border px-4 py-3 font-sans text-foreground focus:outline-none focus:border-primary transition-colors resize-none"
+                ></textarea>
+              </div>
+              <button 
+                type="submit" 
+                className="inline-flex justify-center items-center gap-2 px-8 py-4 bg-foreground text-background font-sans text-sm uppercase tracking-widest hover:bg-primary transition-colors group"
+              >
+                Send Message
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="group-hover:translate-x-1 transition-transform">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </form>
           </div>
         </motion.div>
 
