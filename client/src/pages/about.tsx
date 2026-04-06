@@ -17,7 +17,7 @@ export default function About() {
             <img 
               src={headshot} 
               alt="Cate Brunette Portrait" 
-              className="w-full h-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-700"
+              className="w-full h-full object-cover object-top transition-all duration-700"
             />
           </div>
         </motion.div>
