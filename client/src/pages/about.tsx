@@ -81,6 +81,17 @@ export default function About() {
               </div>
               
               <div>
+                <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-6 text-foreground">Contact</h3>
+                <ul className="space-y-3 font-sans text-secondary font-light">
+                  <li>
+                    <a href="mailto:catebrunette@icloud.com" className="hover:text-primary transition-colors">
+                      catebrunette@icloud.com
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              
+              <div>
                 <h3 className="font-sans text-sm tracking-widest uppercase font-medium mb-6 text-foreground">Skills & Tools</h3>
                 <ul className="space-y-3 font-sans text-secondary font-light">
                   <li>• Adobe Illustrator & Photoshop</li>
